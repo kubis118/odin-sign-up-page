@@ -1,6 +1,21 @@
+:root {
+    --button-color: #596D48;
+    --input-border-color: #E5E7EB;
+    --input-border-focus: rgb(3, 144, 252);
+    --input-invalid-color: red;
+    --background-color: rgb(233, 233, 233);
+    --background-color-transparent: rgba(0, 0, 0, 0.600);
+}
+
+p, h2, label {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
 body {
     display: flex;
     flex-direction: row;
+    margin: 0;
+    padding: 0;
 }
 
 .background-image{
@@ -14,10 +29,10 @@ body {
     justify-content: center;
     align-items: center;
 
-    top: 10rem;
-
-    background-color: rgba(0, 0, 0, 0.600);
+    top: 9rem;
     width: 40vw;
+
+    background-color: var(--background-color-transparent);
 }
 
 h1 {
@@ -28,4 +43,9 @@ h1 {
 
 .logo {
     height: 110px;
+}
+
+.form-text, 
+.button-text {
+    background-color: var(--background-color);
 }
