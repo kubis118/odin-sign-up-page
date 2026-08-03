@@ -3,11 +3,14 @@
     --input-border-color: #E5E7EB;
     --input-border-focus: rgb(3, 144, 252);
     --input-invalid-color: red;
-    --background-color: rgb(233, 233, 233);
+    --background-color: rgb(243, 243, 243);
     --background-color-transparent: rgba(0, 0, 0, 0.600);
 }
 
-p, h2, label {
+p, 
+h2, 
+label, 
+input {
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
 }
 
@@ -20,6 +23,7 @@ body {
 
 .background-image{
     width: 40vw;
+    aspect-ratio: 2/3;
 }
 
 .container-logo {
@@ -45,7 +49,74 @@ h1 {
     height: 110px;
 }
 
-.form-text, 
-.button-text {
+.container {
+    width: 60vw;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-section, 
+.button-section {
     background-color: var(--background-color);
+    padding-left: 2rem;
+}
+
+.description-text {
+    padding: 8rem 0 1rem 0;
+    font-weight: 700;
+
+    width: 33rem;
+}
+
+.description-text2 {
+    padding-bottom: 3rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    padding: 1rem 0;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+h2 {
+   grid-column: 1 / span 2;
+   justify-self: left;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    padding-bottom: 1rem;
+}
+
+input {
+    font-size: 15px !important;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif !important;
+    width: 15rem;
+    height: 2rem;
+
+    border-radius: 5px;
+    border-width: 1px;
+    padding-left: 10px;
+}
+
+label {
+    padding: 0 0 .2rem 0;
+}
+
+.user-form {
+    display: grid;
+    grid-template-columns: auto auto;
+    padding-left: 2rem;
+}
+
+.button-section {
+    flex-grow: 1;
 }
